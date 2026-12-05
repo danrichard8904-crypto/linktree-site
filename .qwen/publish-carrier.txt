@@ -4,3 +4,4 @@ so a commit containing only file deletions cannot be expressed in .publish-reque
 This file exists to ride the same commit as the deletion of the duplicated portfolio
 video (hair-20260907-5.mp4 + poster, duplicate of hair-20260820-4.mp4).
 It is referenced by nothing in the site and is safe to delete by hand.
+lane-A v3 test publish 2026-12-05T22:03:41Z
